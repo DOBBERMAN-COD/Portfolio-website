@@ -1,0 +1,122 @@
+/* Desktop screens */
+@media (max-width: 78.4rem) {
+  html {
+    font-size: 75%;
+  }
+
+  .about-section {
+    height: 80vh;
+  }
+
+  .about-section h2 {
+    font-size: 1.8rem;
+    line-height: 1;
+    margin-bottom: 1.25rem;
+  }
+
+  .portofolio-card {
+    padding: 3.7rem;
+  }
+
+  .portofolio-card h3 {
+    font-size: 1rem;
+  }
+
+  .portofolio-card a {
+    padding: 0.5rem;
+    font-size: 0.7rem;
+  }
+
+  .portfolio-card p {
+    font-size: 0.8rem;
+    line-height: 1.4;
+    padding-top: 1.25rem;
+  }
+}
+
+/* mobile phones */
+@media (max-width: 46.5rem) {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    font-size: 60%;
+  }
+
+  .hero-content img {
+    height: auto;
+  }
+
+  .portfolio {
+    padding: 1rem;
+  }
+
+  .portfolio-card {
+    margin-left: 1.25rem;
+  }
+}
+
+@media (max-width: 35rem) {
+  html {
+    font-size: 50%;
+  }
+
+  .hero-btn {
+    width: 80%;
+    margin-bottom: 1.25rem;
+  }
+
+  .portfolio {
+    column-gap: 1.25rem;
+  }
+
+  .portfolio-card {
+    width: 100%;
+    height: auto;
+    margin: 0;
+  }
+
+  .portfolio-card img {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+@media (max-width: 21rem) {
+  .hero-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-content p {
+    font-size: 0.875rem;
+  }
+
+  .about-section {
+    margin: 0;
+    margin-bottom: 5rem;
+  }
+
+  .about-content {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .about-content h2 {
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+  }
+
+  .about-content p {
+    font-size: 1rem;
+    line-height: 1.3;
+  }
+}
